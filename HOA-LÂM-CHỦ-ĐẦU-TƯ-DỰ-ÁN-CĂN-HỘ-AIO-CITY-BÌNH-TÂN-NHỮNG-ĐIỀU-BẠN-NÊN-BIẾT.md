@@ -19,5 +19,9 @@ Vui an cư đầu tư cùng Mr. Triều 09166949 là dịch vụ tư vấn chín
 [https://prezi.com/p/pbunop0eyqc_/hoa-lam-chu-au-tu-du-an-can-ho-aio-city-nhung-ieu-ban-nen-biet/#present](https://prezi.com/p/pbunop0eyqc_/hoa-lam-chu-au-tu-du-an-can-ho-aio-city-nhung-ieu-ban-nen-biet/#present)
 
 [https://www.vingle.net/posts/2620818](https://www.vingle.net/posts/2620818)
-[https://www.flickr.com/photos/181615701@N03/47957462691/in/dateposted-public/](https://www.flickr.com/photos/181615701@N03/47957462691/in/dateposted-public/)
+
+[https://www.flickr.com/photos/181615701@N03/47957462691/in/dateposted-public/]
+
+(https://www.flickr.com/photos/181615701@N03/47957462691/in/dateposted-public/)
+
 [https://myspace.com/doanvuongtrieu1/mixes/streammix-728933/photo/374174982](https://myspace.com/doanvuongtrieu1/mixes/streammix-728933/photo/374174982)
