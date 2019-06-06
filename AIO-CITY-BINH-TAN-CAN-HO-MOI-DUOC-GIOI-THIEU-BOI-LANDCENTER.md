@@ -22,4 +22,4 @@ Bao quanh khu vực Aio City Bình Tân cũng như lân cận nhờ thu hút đ�
 
 [Aio City on Twitter](https://twitter.com/doanvuongtrieu/status/1136585396656074753)
 
-[Aio City on Pinterest](https://www.pinterest.com/pin/658088564282490447)
+[Aio City on Vingle](https://www.vingle.net/posts/2622176)
