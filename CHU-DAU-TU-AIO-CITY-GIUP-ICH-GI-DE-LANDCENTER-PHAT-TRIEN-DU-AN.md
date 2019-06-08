@@ -16,9 +16,9 @@ Là một nhà đầu tư có tâm với nghề, sẽ không để cho khách h�
 
 Sources:
 
-[Aio City on Getpocket](https://getpocket.com/@doanvuongtrieu1/share/4255431)
+[Aio City on Pinterest](https://www.pinterest.com/pin/658088564282606991)
 
-[Aio City on Plurk](https://www.plurk.com/p/ncrdmg)
+[Aio City on Visual](https://visual.ly/community/Others/home/can-ho-aio-city-hien-dai-mang-den-loi-ich-cho-khach-hang-landcenter)
 
 [Aio City on Trello]()
 
