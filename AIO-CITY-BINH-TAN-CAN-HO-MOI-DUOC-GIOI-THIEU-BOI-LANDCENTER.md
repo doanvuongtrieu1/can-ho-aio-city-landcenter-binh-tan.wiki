@@ -16,9 +16,9 @@ Bao quanh khu vực Aio City Bình Tân cũng như lân cận nhờ thu hút đ�
 
 **Sources:**
 
-[Aio City on Getpocket](https://getpocket.com/@doanvuongtrieu1/share/4253934) 
+[Aio City on Pinterest](https://www.pinterest.com/pin/658088564282490447) 
 
-[Aio City on Plurk](https://www.plurk.com/p/ncpu5s)
+[Aio City on Visual](https://visual.ly/community/Others/business/cu-ly-tuong-cung-aio-city-landcenter-ten-lua)
 
 [Aio City on Trello]()
 
