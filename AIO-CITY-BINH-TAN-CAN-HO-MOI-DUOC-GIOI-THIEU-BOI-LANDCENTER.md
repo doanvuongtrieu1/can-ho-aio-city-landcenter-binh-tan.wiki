@@ -20,6 +20,6 @@ Bao quanh khu vực Aio City Bình Tân cũng như lân cận nhờ thu hút đ�
 
 [Aio City on Visual](https://visual.ly/community/Others/business/cu-ly-tuong-cung-aio-city-landcenter-ten-lua)
 
-[Aio City on Trello]()
+[Aio City on Trello](https://trello.com/c/gQc0JALc/76-can-ho-aio-city-lua-chon-uu-tien-landcentervn-danh-cho-khach-hang)
 
 [Aio City on Vingle](https://www.vingle.net/posts/2622176)
