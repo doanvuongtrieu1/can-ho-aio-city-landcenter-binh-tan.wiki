@@ -20,6 +20,6 @@ Sources:
 
 [Aio City on Visual](https://visual.ly/community/Others/home/can-ho-aio-city-hien-dai-mang-den-loi-ich-cho-khach-hang-landcenter)
 
-[Aio City on Trello]()
+[Aio City on Trello](https://trello.com/c/yMmm5Wec/77-dau-tu-aio-city-cung-landcentervn-chua-bao-gio-la-hoi-han)
 
 [Aio City on Vingle](https://www.vingle.net/posts/2625059)
