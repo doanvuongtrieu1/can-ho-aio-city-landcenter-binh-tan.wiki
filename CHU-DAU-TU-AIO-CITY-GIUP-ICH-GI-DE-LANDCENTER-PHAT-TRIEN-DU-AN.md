@@ -1,4 +1,4 @@
-Là một nhà chủ đầu tư, khi bạn có được nhiều dự án thì dành hết thời gian dành cho chúng. Với vai trò là người đi bán căn hộ cao cấp [Aio City](https://dantri.com.vn/kinh-doanh/aio-city-du-an-can-ho-ngon-bo-re-tai-binh-tan-20190605131744465.htm) người mua nhà giống như một cô gái, khi cô ấy hỏi, dù mệt mỏi tới mấy cũng nên trả lời nhẹ nhàng. Nếu muốn cô ấy hiểu thì hãy bình đạm giải thích làm như vậy khách hàng sẽ cảm thấy vẻ thiện cảm hơn khi mua một căn hộ ở Aio City
+Là một nhà chủ đầu tư, khi bạn có được nhiều dự án thì dành hết thời gian dành cho chúng. Với vai trò là người đi bán căn hộ cao cấp [**Aio City**](https://dantri.com.vn/kinh-doanh/aio-city-du-an-can-ho-ngon-bo-re-tai-binh-tan-20190605131744465.htm) người mua nhà giống như một cô gái, khi cô ấy hỏi, dù mệt mỏi tới mấy cũng nên trả lời nhẹ nhàng. Nếu muốn cô ấy hiểu thì hãy bình đạm giải thích làm như vậy khách hàng sẽ cảm thấy vẻ thiện cảm hơn khi mua một căn hộ ở Aio City
 
 Nhiều nhà đầu tư họ không quan tâm tới cảm xúc của người mua căn hộ, họ chỉ nghĩ cho lợi ích bản thân mình mà thôi, Khi người mua căn hộ hỏi " dự án bọn anh làm tới đâu rồi ", chỉ là họ muốn quan tâm rằng dự án Aio City được xây dựng tới đâu và họ muốn được tư vấn về nhưng tiện ích khi mua căn hộ ở đây, khách hàng biết tất tần tật về mọi thứ nơi đây từ vị trí , sinh hoạt như thế nào, khi người mua đang suy nghĩ rằng nhân viên bán căn hộ có đang chém gió với mình thì họ chỉ mong được sự an ủi từ phía người bán căn hộ rằng " anh chị yên tâm, bên em là khu căn hộ cao cấp nên mọi thứ rất sạch sẽ và an ninh".
 
@@ -11,15 +11,18 @@ Là một nhà đầu tư có tâm với nghề, sẽ không để cho khách h�
 **Vui an cư đầu tư cùng Mr. Triều 09166949** là dịch vụ tư vấn chính thức của landcenter.vn dành cho bất động sản như mua bán, cho thuê, ký gởi các loại căn hộ, nhà phố, đất nền…với hơn 3 năm kinh nghiệm trong nghề. Ở mỗi dự án khác nhau, tôi sẽ có những góc nhìn khác nhau để giúp khách hàng có thêm nhiều thông tin để dễ dàng hơn trong việc lựa chọn dự án. Có thể là mua ở đâu sống tốt, dự án nào chủ đầu tư uy tín, giải pháp tài chính nào phù hợp. Quý khách có thể chia sẻ với Vui an cư đầu tư cùng Mr. Triều 09166949 để đem lại cho quý khách những giải pháp phù hợp nhất có thể.
 
 **Founder Landcenter.vn - Đoàn Vương Triều**
+
 **Email:** doanvuongtrieu@gmail.com
+
 **Phone Number:** +84909166949
 
-Sources:
 
-[Aio City on Pinterest](https://www.pinterest.com/pin/658088564282606991)
+**Sources:**
 
-[Aio City on Visual](https://visual.ly/community/Others/home/can-ho-aio-city-hien-dai-mang-den-loi-ich-cho-khach-hang-landcenter)
+[**Aio City on Getpocket**](https://getpocket.com/@doanvuongtrieu1/share/4253934)
 
-[Aio City on Trello](https://trello.com/c/yMmm5Wec/77-dau-tu-aio-city-cung-landcentervn-chua-bao-gio-la-hoi-han)
+[**Aio City on Plurk**](https://www.plurk.com/p/ncpu5s)
 
-[Aio City on Vingle](https://www.vingle.net/posts/2625059)
+[**Aio City on Prezi**](https://prezi.com/view/Q9GrJ3hqQED7vNr4mmrq/)
+
+[**Aio City on Enetget**](https://enetget.com/post/312197_ba-diem-loi-the-cua-can-ho-aio-city-binh-tan-theo-danh-gia-san-giao-dich-landcen.html)
